@@ -15,9 +15,9 @@ This will start a server on the default local port, 4567.
 
 
 ## Using the API
+![](https://i.imgur.com/jQkt4qO.png)
 
 The following examples illustrate how to interact with the ZCPR API using curl on the command line:
-
 ```
 curl http://localhost:4567/
 
@@ -64,5 +64,3 @@ Running `rake` from the root directory will run the test suite, located in `zipc
 ## Linter: Rubocop
 
 Execute the command: `rake rubocop` from the root directory and the linter, Rubocop, will run through the code.  To make changes to the style rules, refer to the documentation at https://rubocop.readthedocs.io/en/latest/ and edit the config file: `.rubocop.yml`
-
-![](https://i.imgur.com/jQkt4qO.png)
